@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoService</title>
+    <link rel="stylesheet" href="EX_APP.css">
+</head>
+<body>
+    <!-- Header -->
+     <header>
+        <h1>EcoService</h1>
+        <nav>
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- Section Accueil -->
+     <section id="accueil" class="section-accueil">
+        <h2>Bienvenue chez EcoService</h2>
+        <p>Nous fournissons des services professionnels pour un monde plus durable.</p>
+    </section>
+    <!-- Section Services -->
+     <section id="services">
+        <h2 class="section-title">Nos Services</h2>
+        <div class="services-container">
+            <div class="service">
+                <h3>Consulting</h3>
+                <p>Conseils sur la durabilité et l’efficacité énergétique.</p>
+            </div>
+            <div class="service">
+                <h3>Installation</h3>
+                <p>Mise en place de solutions écologiques pour votre entreprise.</p>
+            </div>
+            <div class="service">
+                <h3>Maintenance</h3>
+                <p>Suivi et maintenance régulière pour assurer la performance.</p>
+            </div>
+        </div>
+    </section>
+    <!-- Section Projets -->
+     <section id="projets">
+        <h2 class="section-title">Projets</h2>
+        <div class="projets-container">
+            <!-- Projet 1 -->
+             <div class="projet">
+                <img src="Projet Énergie Solaire.jpg" alt="Projet 1">
+                <h3>Projet Énergie Solaire</h3>
+                <input type="checkbox" id="projet1">
+                <p class="description">
+                    Installation de panneaux solaires pour réduire la consommation
+                    énergétique.
+                    <span class="suite">Ce projet a permis d’installer 50 panneaux
+                        solaires sur le toit d’une école, réduisant les coûts d’électricité de 30% paran.
+                    </span>
+                </p>
+                <label for="projet1" class="afficher-suite">Afficher la suite</label>
+            </div>
+            <!-- Projet 2 -->
+             <div class="projet">
+                <img src="Projet Recyclage.jpg" alt="Projet 2">
+                <h3>Projet Recyclage</h3>
+                <input type="checkbox" id="projet2">
+                <p class="description">
+                    Mise en place de centres de recyclage dans la ville.
+                    <span class="suite">Les centres collectent plus de 500 tonnes de déchets recyclables chaque mois, sensibilisant la population à l’environnement.
+                    </span>
+                </p>
+                <label for="projet2" class="afficher-suite">Afficher la suite</label>
+            </div>
+            <!-- Projet 3 -->
+             <div class="projet">
+                <img src="Projet Mobilité Verte.jpg" alt="Projet 3">
+                <h3>Projet Mobilité Verte</h3>
+                <input type="checkbox" id="projet3">
+                <p class="description">Développement de pistes cyclables et bornes de recharge pour vélos électriques.<span class="suite">Le projet a créé 10 km de pistes cyclables et installé 15 stations de recharge, encourageant les déplacements durables en ville.</span>
+                </p>
+                <label for="projet3" class="afficher-suite">Afficher la suite</label>
+            </div>
+        </div>
+    </section>
+    <!-- Section Contact -->
+     <section id="contact">
+        <h2 class="section-title">Contactez-nous</h2>
+        <form>
+            <label for="nom">Nom :</label>
+            <input type="text" id="nom" name="nom" placeholder="Votre nom">
+            <label for="email">Email :</label>
+            <input type="email" id="email" name="email" placeholder="Votre email">
+            <label for="message">Message :</label>
+            <textarea id="message" name="message" placeholder="Votre message"></textarea>
+            <button type="submit">Envoyer</button>
+        </form>
+    </section>
+    <!-- Footer -->
+     <footer>
+        <p>&copy; 2025 EcoService. Tous droits réservés.</p>
+    </footer>
+</body>
+</html>
